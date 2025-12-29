@@ -1,0 +1,54 @@
+/*
+  You don't need to touch this file to complete the assignment!
+  Unless you want to add styles and make it look more beautiful.
+*/
+
+/*
+  Some colors you may find useful:
+  #115ff4
+  #060ce9
+  #28a200
+  #8d2ab5
+  #74119c
+*/
+
+.disabled
+{
+  display: none;
+}
+
+.viewed
+{
+  text-decoration: line-through;
+  background-color: grey !important;
+}
+#score display {
+  font-weight: bold;
+  font-size: 20px;
+
+}
+button {
+  margin: 5px;
+  padding: 10px;
+  font-size: 16px;
+}
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+  text-align: center;
+  padding: 10px;
+}
+th {
+  background-color: #00205c;
+  color: white;
+}
+td {
+  background-color: #0053a0;
+  color: white;
+  width: 150px;
+  height: 100px;
+}
+td:hover {
+  background-color: #00205c;
+  cursor: pointer;
+}
